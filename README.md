@@ -1,4 +1,10 @@
-![PHP](projeto-php.gif)
+![PHP](projeto-php-terminal.gif)
+
+![PHP](projeto-php-banco.gif)
+
+![PHP](projeto-php-pizzaria.gif)
+
+![PHP](projeto-php-portfolio.gif)
 
 # Exercícios de PHP
 
