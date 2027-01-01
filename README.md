@@ -1,3 +1,5 @@
+![PHP](projeto-php.gif)
+
 # Exercícios de PHP
 
 Projeto com exercícios de programação em PHP, organizados por aula. O ambiente
